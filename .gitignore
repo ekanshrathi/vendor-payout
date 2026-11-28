@@ -1,0 +1,15 @@
+.env
+node_modules
+dist
+server
+.DS_Store
+
+
+
+
+internal/domain/domain.go
+internal/domain/domain_test.go
+internal/service/calc.go
+internal/service/calc_test.go
+internal/service/week.go
+internal/service/week_test.go
