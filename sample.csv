@@ -1,0 +1,5 @@
+vendor_code,shipment_id,delivered_at,weight_kg
+V001,SHP1001,2026-11-16,2.5
+V001,SHP1002,2026-11-17,6.0
+V002,SHP1003,2026-11-18,1.2
+V002,SHP1004,2026-13-01,3.0
