@@ -133,23 +133,23 @@ export default function App() {
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b">
-              <th>Vendor</th>
-              <th>Shipments</th>
-              <th>Gross</th>
-              <th>TDS</th>
-              <th>Net</th>
-              <th>Status</th>
-              <th></th>
+              <th className="px-3 py-1">Vendor</th>
+              <th className="px-3 py-1">Shipments</th>
+              <th className="px-3 py-1">Gross</th>
+              <th className="px-3 py-1">TDS</th>
+              <th className="px-3 py-1">Net</th>
+              <th className="px-3 py-1">Status</th>
+              <th className="px-3 py-1"></th>
             </tr>
           </thead>
           <tbody>
             {payouts.map((p) => (
               <tr key={p.id} className="border-b">
-                <td>{p.vendor_code}</td>
-                <td>{p.shipment_count}</td>
-                <td>₹{p.gross.toFixed(2)}</td>
-                <td>₹{p.tds.toFixed(2)}</td>
-                <td>₹{p.net.toFixed(2)}</td>
+                <td className="px-3">{p.vendor_code}</td>
+                <td className="px-3">{p.shipment_count}</td>
+                <td className="px-3">₹{p.gross.toFixed(2)}</td>
+                <td className="px-3">₹{p.tds.toFixed(2)}</td>
+                <td className="px-3">₹{p.net.toFixed(2)}</td>
                 <td>
                   <span className={`rounded px-2 py-0.5 ${badge[p.status]}`}>{p.status}</span>
                 </td>
